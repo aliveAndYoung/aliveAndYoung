@@ -1,33 +1,32 @@
 # Youssef Hegazy
 
- Junior Software Engineer |  Computer Engineering Student (Tanta University)
+**DevOps & Cloud Engineer** with a backend background  
+Cairo, Egypt | [LinkedIn](https://linkedin.com/in/youssef-hegazzy) | [Email](mailto:youssefmohamedatalla@gmail.com)
 
----
+## About
 
-###  About Me
-I am a passionate software engineering student with hands-on experience in **full-stack web development** and **backend systems**.  
-I enjoy applying **design patterns**, building **scalable applications**, and writing **clean, maintainable code**.  
-Beyond web development, I’m also a **competitive programmer** with strong foundations in algorithms and data structures.  
+Building and operating cloud infrastructure, containerized workloads and automated delivery pipelines. Backend roots in .NET Core and Node.js, plus a passion for competitive programming.
 
-- Actively seeking **SWE internships** and **entry-level roles**.  
-- Interested in **.NET Core, React, Node.js, Databases, and System Design**.  
-- Excited about solving complex problems and collaborating on impactful projects.  
+## Experience
 
----
+- **DevOps & Cloud Engineer (Intern)**, Apex Arabia: Kubernetes on AWS, Terraform modules, Docker Compose
+- **Backend Engineer (Intern)**, Innotech: .NET Core, design patterns, clean code
 
-### 🔗 Connect With Me
-[LinkedIn](https://linkedin.com/in/youssef-mohamed-lifcouldbedream) • [GitHub](https://github.com/aliveAndYoung) • [Email](mailto:youssefmohamedatalla@gmail.com)
+## Skills
 
----
+**Cloud & IaC** · AWS · Terraform · Ansible · CloudFormation  
+**Containers** · Docker · Kubernetes · Helm · NGINX Ingress  
+**CI/CD** · GitHub Actions · GitLab CI · Jenkins · ArgoCD  
+**Monitoring** · Prometheus · Grafana  
+**Systems** · Linux · Bash · Python · Git  
+**Languages** · C# · JavaScript · TypeScript · C++ · C  
+**Backend & Data** · ASP.NET Core · Node.js · Express · REST APIs · PostgreSQL · MongoDB · SQL Server · MySQL
 
-### 🛠 Tech Stack
-- **Languages:** C, C++, C#, Python, JavaScript, TypeScript, Assembly  
-- **Frameworks & Libraries:** .NET Core, React.js, Next.js, Node.js, Express, Redux, Tailwind CSS  
-- **Databases:** SQL Server, MongoDB  
-- **Tools:** Git, Docker, Linux  
+## Certifications & Achievements
 
----
-
-
-### 📊 GitHub Overview 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aliveAndYoung&layout=compact&theme=default&hide_border=true)
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/3e8b6226-aae5-48c1-96ea-25690aabffc1)
+- [AWS Academy Graduate: Cloud Architecting](https://www.credly.com/badges/ab780c5a-4b86-4522-a129-be836c2d6de2)
+- NTI Digital Egypt Youth: Cloud Services Management & Operation
+- ECPC Regional Finalist, 37th of 400
+- ICPC participant
+- Arab AI Olympiad technical coach
